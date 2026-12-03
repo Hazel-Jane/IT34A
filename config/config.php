@@ -18,6 +18,13 @@ define('DB_USER', $_ENV['DB_USER'] ?? '');
 define('DB_PASS', $_ENV['DB_PASS'] ?? '');
 
 define('BASE_URL','http://localhost/it34a');
+// define('','');
+define('BASE_URL','http://localhost/it3a');
+
+define('DB_HOST','localhost');
+define('DB_NAME','it3a_lab_db');
+define('DB_USER','root');
+define('DB_PASS','');
 
 $user_id = $_SESSION['user_id'] ?? null;
 $user_email = $_SESSION['user_email'] ?? null;
